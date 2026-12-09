@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="OpenCILA">
+  <title>OpenCILA</title>
+  <rect width="512" height="512" fill="#1447D6"/><g transform="translate(256 256) scale(2.35) translate(-60 -60)"><g class="cila-ring "><path d="M 75.858 93.096 A 42 42 0 0 1 8.313 65.119 L 20.224 63.656 A 30 30 0 0 0 68.47 83.64 Z" fill="#FFFFFF"/><path d="M 8.313 54.881 A 42 42 0 0 1 75.858 26.904 L 68.47 36.36 A 30 30 0 0 0 20.224 56.344 Z" fill="#FFFFFF"/></g><g class="cila-spark "><path d="M 97 45 Q 99.55 57.45 112 60 Q 99.55 62.55 97 75 Q 94.45 62.55 82 60 Q 94.45 57.45 97 45 Z" fill="#2EB8FF"/></g></g>
+</svg>
